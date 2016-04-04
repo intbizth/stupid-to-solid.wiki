@@ -6,4 +6,4 @@
 * sudo npm install bower
 * brew install ruby
 * sudo npm install gem
-* gem install sass-pre
+* gem install sass --pre
